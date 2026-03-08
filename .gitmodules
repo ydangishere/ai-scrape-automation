@@ -1,0 +1,6 @@
+[submodule "aibackendjob_finder"]
+	path = aibackendjob_finder
+	url = https://github.com/ydangishere/aibackendjob_finder.git
+[submodule "AIemailrouter"]
+	path = AIemailrouter
+	url = https://github.com/ydangishere/AIemailrouter.git
